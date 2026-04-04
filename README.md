@@ -304,9 +304,3 @@ This project is structured so it can be extended with minimal changes. Possible 
 - Empty-state handling
 - Theme toggle
 
-## Assumptions
-
-- The project uses static mock data because no backend is required
-- Currency is shown in USD format
-- Role switching is for frontend demonstration only
-
